@@ -57,5 +57,13 @@
    "octets": 26889,
    "lecons": 5
   }
- ]
+ ],
+ "revisions": {
+  "format": 1,
+  "fichier": "revisions.json",
+  "empreinte": "8bbe536f3df1328e21fc61d388aebfdb8869ceeb322e17bf903d83b4b347f8f1",
+  "genere": "2026-12-20T09:13:07.161Z",
+  "octets": 101696,
+  "defis": 87
+ }
 }
