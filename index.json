@@ -5,56 +5,56 @@
    "n": 1,
    "nom": "Premiers pas en quartier calme",
    "fichier": "saison-1.json",
-   "empreinte": "8b0bbfb85c78c1122caf18b29aee0a38cb09bd54ec2646b70c390a8db3604aaa",
-   "octets": 41299,
+   "empreinte": "5fd40e64c3d08f86e8b57c0b0c11486371f9a82d28f423ecf57f52bdb7d6a759",
+   "octets": 41552,
    "lecons": 8
   },
   {
    "n": 2,
    "nom": "Centre-ville",
    "fichier": "saison-2.json",
-   "empreinte": "582d95535977c493ac6dc127be2b15999590f06653aef5126c3a32fb11061f13",
-   "octets": 40093,
+   "empreinte": "f3abc989d5c5f05f4436dbe8595686bc0fb17d711361f81300459a72ba2377e7",
+   "octets": 40346,
    "lecons": 7
   },
   {
    "n": 3,
    "nom": "Hors agglomération",
    "fichier": "saison-3.json",
-   "empreinte": "149e02905614025300612836b121ad205c98f86409d0e12695db685441e2dfc2",
-   "octets": 38849,
+   "empreinte": "947f877abba608081f4a9e16c452b1fed6d9e2b92c5b596aa551239563c40d22",
+   "octets": 39102,
    "lecons": 7
   },
   {
    "n": 4,
    "nom": "Autoroute",
    "fichier": "saison-4.json",
-   "empreinte": "b3f1d457056a6ba44e853c5635c4d2af72872322471f01b1ef193175caeb7b68",
-   "octets": 33540,
+   "empreinte": "08329836eab9c5eeadfbbb2b4d8317e874922a634a22d2a3da46b0f17511c042",
+   "octets": 34043,
    "lecons": 7
   },
   {
    "n": 5,
    "nom": "Conditions difficiles",
    "fichier": "saison-5.json",
-   "empreinte": "32bfccabd5974b6b579c6751212ec524838b7974d1909533c9c1df9d4b8e3321",
-   "octets": 46798,
+   "empreinte": "6bf6c46b3b2e6c9d888bcf3afa0aa923f049b6ad6261f0ea66add97018c7d138",
+   "octets": 47051,
    "lecons": 6
   },
   {
    "n": 6,
    "nom": "Le conducteur et son véhicule",
    "fichier": "saison-6.json",
-   "empreinte": "60c55aadc5f9a9134089ab6a887bf17555b1da69cd0d3189ea9635ece7e9a89c",
-   "octets": 50868,
+   "empreinte": "b6342a380eb46007f57e35399dd0be7ebac553e7fa44330cdffe02dd96391177",
+   "octets": 51121,
    "lecons": 6
   },
   {
    "n": 7,
    "nom": "Imprévus",
    "fichier": "saison-7.json",
-   "empreinte": "5d25b0ac403aa3dd529d64e0c1eb28656451d54c4c9871da1ab85aea8d769a1e",
-   "octets": 45193,
+   "empreinte": "dce205bc290942f87ed450aabbbc57bb13791bff6d36de074be9dffa896751b2",
+   "octets": 45446,
    "lecons": 5
   }
  ],
