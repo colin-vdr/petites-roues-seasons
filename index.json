@@ -13,49 +13,49 @@
    "n": 2,
    "nom": "Centre-ville",
    "fichier": "saison-2.json",
-   "empreinte": "e60122b50175de4469fee9839bf5038fe06d38eb8baf677c0b957494651cd700",
-   "octets": 49332,
-   "lecons": 9
+   "empreinte": "0cf41b18d45232e2fc38fa854c6ce109a2311d5a887833471fa08f3a52b6c13a",
+   "octets": 54856,
+   "lecons": 10
   },
   {
    "n": 3,
    "nom": "Hors agglomération",
    "fichier": "saison-3.json",
-   "empreinte": "9b723098cc78c7bee7a48823024522bd696970afd9b085d8b322bfaa62d67487",
-   "octets": 47240,
-   "lecons": 9
+   "empreinte": "670a8bc320b22af06995e98ca2a68fdaaf6ecc1d3053fec10017ba6edf203e8a",
+   "octets": 53019,
+   "lecons": 10
   },
   {
    "n": 4,
    "nom": "Autoroute",
    "fichier": "saison-4.json",
-   "empreinte": "8885f16233af513d47cc34cf1b7784e77f98df9db187668469213d3ed9e4373a",
-   "octets": 37877,
-   "lecons": 8
+   "empreinte": "de2dc27f4c8402d3229f8a1d4de60c56e09b66571e5063d39b4fdaf035b6af2e",
+   "octets": 43335,
+   "lecons": 9
   },
   {
    "n": 5,
    "nom": "Conditions difficiles",
    "fichier": "saison-5.json",
-   "empreinte": "92be19a286f6dcc702cc0a4244540e587ad29476be6c3df06a4e57c79e9f733b",
-   "octets": 54359,
-   "lecons": 7
+   "empreinte": "98104c578d2fa7235bb7dcf6875af01ad6411c7832a74e4be869b1f34a11add1",
+   "octets": 66192,
+   "lecons": 9
   },
   {
    "n": 6,
    "nom": "Le conducteur et son véhicule",
    "fichier": "saison-6.json",
-   "empreinte": "a9aeb099c9adcda1b1583961141020677368c3c2cc52171dba319c2af65e01c1",
-   "octets": 58272,
-   "lecons": 7
+   "empreinte": "3e2e4e76a78804bd14ffe8a25b0fa723e80d45ff4f22fe6a9b0c72d3133e244e",
+   "octets": 70306,
+   "lecons": 9
   },
   {
    "n": 7,
    "nom": "Imprévus",
    "fichier": "saison-7.json",
-   "empreinte": "7a70172dcee1e908061a3a8ae9c27f8a3383367457ff4522e257f84c39f8ac26",
-   "octets": 51908,
-   "lecons": 6
+   "empreinte": "f7873a3a998e96035e71a84c34897b377b6ae2bfb86c2b34435180fcbaa76b05",
+   "octets": 70191,
+   "lecons": 9
   }
  ],
  "revisions": {
