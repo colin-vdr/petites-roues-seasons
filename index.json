@@ -5,49 +5,49 @@
    "n": 1,
    "nom": "Premiers pas en quartier calme",
    "fichier": "saison-1.json",
-   "empreinte": "0bac14dd9838194aaf5db50f7bb0a09bc03e8c7c02dbeabfdef71d3995a6170b",
-   "octets": 50416,
-   "lecons": 10
+   "empreinte": "779def294cfb0ba0844d330d8a482708b1b39b40aee25e46f5902425866d510a",
+   "octets": 55624,
+   "lecons": 11
   },
   {
    "n": 2,
    "nom": "Centre-ville",
    "fichier": "saison-2.json",
-   "empreinte": "0cf41b18d45232e2fc38fa854c6ce109a2311d5a887833471fa08f3a52b6c13a",
-   "octets": 54856,
-   "lecons": 10
+   "empreinte": "8f055e7a386ca1a9c9386144e2f91de06e6481ca73b6bf53d2f58d1c73fab623",
+   "octets": 65615,
+   "lecons": 12
   },
   {
    "n": 3,
    "nom": "Hors agglomération",
    "fichier": "saison-3.json",
-   "empreinte": "670a8bc320b22af06995e98ca2a68fdaaf6ecc1d3053fec10017ba6edf203e8a",
-   "octets": 53019,
-   "lecons": 10
+   "empreinte": "014899cd4a811099ab8ec78284af99bf86d4582e31d903f781aa3ac744fa1e38",
+   "octets": 63001,
+   "lecons": 12
   },
   {
    "n": 4,
    "nom": "Autoroute",
    "fichier": "saison-4.json",
-   "empreinte": "de2dc27f4c8402d3229f8a1d4de60c56e09b66571e5063d39b4fdaf035b6af2e",
-   "octets": 43335,
-   "lecons": 9
+   "empreinte": "548a6b29ee93bb1e569597d4046b93942389c1bf0f9ad3cfea5ba70c5106e41d",
+   "octets": 53071,
+   "lecons": 11
   },
   {
    "n": 5,
    "nom": "Conditions difficiles",
    "fichier": "saison-5.json",
-   "empreinte": "98104c578d2fa7235bb7dcf6875af01ad6411c7832a74e4be869b1f34a11add1",
-   "octets": 66192,
-   "lecons": 9
+   "empreinte": "74408fb8fa8c3de9eaf974c19347021ceacbdec33258aa90858693beaae9b5cd",
+   "octets": 72323,
+   "lecons": 10
   },
   {
    "n": 6,
    "nom": "Le conducteur et son véhicule",
    "fichier": "saison-6.json",
-   "empreinte": "3e2e4e76a78804bd14ffe8a25b0fa723e80d45ff4f22fe6a9b0c72d3133e244e",
-   "octets": 70306,
-   "lecons": 9
+   "empreinte": "13f69c2a4407871f4c23aca668ffd28f054634a17d0b7f8f3894062e59968840",
+   "octets": 80676,
+   "lecons": 11
   },
   {
    "n": 7,
